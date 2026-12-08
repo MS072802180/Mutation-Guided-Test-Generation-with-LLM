@@ -1,19 +1,4 @@
-"""
-Entry point.
-
-  python run_experiment.py --selftest              check the mutation engine (no API key)
-  python run_experiment.py --check-llm             send one tiny prompt to your LLM
-  python run_experiment.py --list-models           list model names your key can use
-  python run_experiment.py --plan --suite all --sample 40 --repeats 3
-                                                   show the plan and LLM-call budget, run nothing
-
-  python run_experiment.py --mode both             the 8 hand-written targets, both modes
-  python run_experiment.py --suite all --sample 40 --repeats 3 --mode both
-                                                   statistical study: 8 hand-written + 40 HumanEval
-                                                   targets, 3 independent repeats
-  python run_experiment.py --resume 20261112_101500
-                                                   continue a stopped run (e.g. after the daily quota)
-"""
+"""Command-line entry point for all experiments (see README.md)."""
 from __future__ import annotations
 
 import argparse

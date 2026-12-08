@@ -1,0 +1,19 @@
+"""Original HumanEval tests for HumanEval/162, applied to the renamed variant."""
+from hr162_renamed import *  # noqa: F401,F403
+from hr162_renamed import solve as candidate
+
+def check(candidate):
+
+    # Check some simple cases
+    assert candidate('Hello world') == '3e25960a79dbc69b674cd4ec67a72c62'
+    assert candidate('') == None
+    assert candidate('A B C') == '0ef78513b0cb8cef12743f5aeb35f888'
+    assert candidate('password') == '5f4dcc3b5aa765d61d8327deb882cf99'
+
+    # Check some edge cases that are easy to work out by hand.
+    assert True
+
+
+
+def test_humaneval_check():
+    check(candidate)

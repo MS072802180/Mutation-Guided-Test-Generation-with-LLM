@@ -1,0 +1,154 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "1. Self-test (no API key)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_experiment.py",
+            "args": [
+                "--selftest"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "2. Check LLM connection",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_experiment.py",
+            "args": [
+                "--check-llm"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "3. Quick run (triangle, 2 iterations)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_experiment.py",
+            "args": [
+                "--targets",
+                "triangle",
+                "--iterations",
+                "2"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "4. Plan study A (no calls)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_experiment.py",
+            "args": [
+                "--plan",
+                "--suite",
+                "all",
+                "--sample",
+                "40",
+                "--repeats",
+                "3",
+                "--mode",
+                "all"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "A. Main study: 48 targets x 3 repeats x 3 modes",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_experiment.py",
+            "args": [
+                "--suite",
+                "all",
+                "--sample",
+                "40",
+                "--repeats",
+                "3",
+                "--mode",
+                "all"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "B. Contamination check (renamed twins)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_experiment.py",
+            "args": [
+                "--suite",
+                "humaneval",
+                "--sample",
+                "40",
+                "--with-renamed",
+                "--repeats",
+                "1",
+                "--mode",
+                "mutation"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "C. Second model (Ollama qwen2.5-coder:7b)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_experiment.py",
+            "args": [
+                "--suite",
+                "all",
+                "--sample",
+                "40",
+                "--repeats",
+                "1",
+                "--mode",
+                "all",
+                "--provider",
+                "ollama",
+                "--model",
+                "qwen2.5-coder:7b"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "D1. Export diagnosis validation sheet",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/validate_diagnosis.py",
+            "args": [
+                "export"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "D2. Score diagnosis validation sheet",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/validate_diagnosis.py",
+            "args": [
+                "score"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Rebuild figures + slides + export (latest run)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/make_figures.py",
+            "args": [
+                "--slides",
+                "--export",
+                "main"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}

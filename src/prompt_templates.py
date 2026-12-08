@@ -1,18 +1,4 @@
-"""
-Prompt templates.
-
-INITIAL_PROMPT          iteration 0, identical for every mode (vanilla baseline)
-MUTATION_FEEDBACK       survivor-guided prompting (survey Category B), with each
-                        survivor's line, change and root-cause hint
-COVERAGE_FEEDBACK       coverage-guided prompting: the uncovered lines and branch
-                        outcomes are fed back (how most LLM test generators work;
-                        AdverTest compares against this). When everything is
-                        covered there is no signal left and it asks for stronger tests.
-BLIND_FEEDBACK          ablation/control: same loop and budget, but NO mutant
-                        information. Comparing it with MUTATION_FEEDBACK shows
-                        whether gains come from mutation feedback or just from
-                        iterating (the disagreement noted in the survey's RQ3).
-"""
+"""Prompt templates for the initial attempt and the three feedback modes."""
 
 INITIAL_PROMPT = """You are an expert Python test engineer.
 Write a pytest test suite for the module below.

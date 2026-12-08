@@ -1,9 +1,4 @@
-"""
-Mutation score of HumanEval's own hand-written tests (a human baseline).
-
-Deterministic, so results are cached in results/human_baseline.json and only
-computed once per target.
-"""
+"""Mutation score of HumanEval's own hand-written tests (human baseline)."""
 from __future__ import annotations
 
 import hashlib

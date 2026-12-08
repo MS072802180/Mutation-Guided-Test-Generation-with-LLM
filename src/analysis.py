@@ -1,28 +1,4 @@
-"""
-Aggregates a run into per-target data points and runs the statistical tests.
-
-Design (for the paper's Method section):
-  * Unit of analysis = target program. Scores are averaged over the independent
-    repeats first, so repeats are not counted as extra samples.
-  * Paired, two-sided Wilcoxon signed-rank tests over targets; effect sizes
-    (matched-pairs rank-biserial r, Vargha-Delaney A12); 95% bootstrap CI of the
-    mean difference; Holm correction within each family of comparisons.
-  * Iteration 0 is shared by all modes within a repeat (same prompt), so every
-    mode starts from the same suite.
-  * Raw mutation score = killed / all mutants (after Trivial Compiler
-    Equivalence). Adjusted score = killed / detectable mutants, where a mutant
-    is detectable if at least one test suite in the run (any mode, any repeat,
-    or HumanEval's human tests) kills it. Mutants nobody kills are likely
-    equivalent; the adjusted score removes them (sensitivity analysis).
-  * "headroom" repeats the tests on targets whose iteration-0 score is below
-    100%: targets solved perfectly before any feedback cannot show a
-    difference between modes (pre-treatment selection, so unbiased).
-  * Renamed HumanEval twins are analyzed in their own family and in the
-    contamination check (original vs. renamed), never pooled with the
-    originals, so no problem is counted twice.
-
-Outputs: per_target_means.csv, stats_comparisons.csv, stats_table.tex, stats_summary.txt
-"""
+"""Aggregates a run into per-target data and runs the statistical tests."""
 from __future__ import annotations
 
 import csv

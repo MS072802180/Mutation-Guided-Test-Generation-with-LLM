@@ -1,0 +1,21 @@
+"""Original HumanEval tests for HumanEval/143, applied to the renamed variant."""
+from hr143_renamed import *  # noqa: F401,F403
+from hr143_renamed import solve as candidate
+
+def check(candidate):
+
+    # Check some simple cases
+    assert candidate("This is a test") == "is"
+    assert candidate("lets go for swimming") == "go for"
+    assert candidate("there is no place available here") == "there is no place"
+    assert candidate("Hi I am Hussein") == "Hi am Hussein"
+    assert candidate("go for it") == "go for it"
+
+    # Check some edge cases that are easy to work out by hand.
+    assert candidate("here") == ""
+    assert candidate("here is") == "is"
+
+
+
+def test_humaneval_check():
+    check(candidate)

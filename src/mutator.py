@@ -1,27 +1,4 @@
-"""
-Rule-based mutant generator (standard library only).
-
-Replaces MutPy, which is unmaintained (last release 2019) and does not run on
-current Python versions. The operator set follows MutPy's naming:
-
-    AOR  arithmetic operator replacement      a + b   ->  a - b
-    ROR  relational operator replacement      a < b   ->  a <= b
-    LCR  logical connector replacement        a and b ->  a or b
-    COI  conditional operator insertion       if c:   ->  if not c:
-    UOD  unary operator deletion              -x      ->  x
-    CRP  constant replacement                 5 -> 6, True -> False, "s" -> ""
-    ASR  augmented assignment replacement     x += 1  ->  x -= 1
-    SDL  statement deletion                   x = f() ->  pass
-    RVR  return value replacement             return e -> return None
-
-Every mutant is described as "replace node X with node X'". The same
-description is used twice:
-  1. to build the mutant module (X replaced by X'), and
-  2. to build an *instrumented* module, where X is replaced by a probe that
-     records whether the location was reached and whether X and X' produced
-     different values (infection). This powers the root-cause diagnosis of
-     surviving mutants (reach / infect / propagate).
-"""
+"""Rule-based mutant generator with MutPy-style operators (standard library only)."""
 from __future__ import annotations
 
 import ast

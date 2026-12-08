@@ -1,0 +1,2758 @@
+{
+ "hr000_renamed": {
+  "key": "a78a68ce3e7ae319",
+  "mutation_score": 0.9091,
+  "total": 11,
+  "killed": 10,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 1,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   7
+  ],
+  "derived_from": "he000"
+ },
+ "hr001_renamed": {
+  "key": "5bf308d72c5fab90",
+  "mutation_score": 1.0,
+  "total": 25,
+  "killed": 25,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he001"
+ },
+ "hr002_renamed": {
+  "key": "d0519631e92f6b8c",
+  "mutation_score": 1.0,
+  "total": 3,
+  "killed": 3,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he002"
+ },
+ "hr003_renamed": {
+  "key": "de87b8cee433f24e",
+  "mutation_score": 1.0,
+  "total": 12,
+  "killed": 12,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he003"
+ },
+ "hr004_renamed": {
+  "key": "0d375633629c1f32",
+  "mutation_score": 1.0,
+  "total": 5,
+  "killed": 5,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he004"
+ },
+ "hr005_renamed": {
+  "key": "1e032dc10fc65fd6",
+  "mutation_score": 1.0,
+  "total": 11,
+  "killed": 11,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he005"
+ },
+ "hr006_renamed": {
+  "key": "13d8e5b1d990f55b",
+  "mutation_score": 0.9412,
+  "total": 17,
+  "killed": 16,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   6
+  ],
+  "derived_from": "he006"
+ },
+ "hr007_renamed": {
+  "key": "c8f87b70c20dcb10",
+  "mutation_score": 1.0,
+  "total": 2,
+  "killed": 2,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he007"
+ },
+ "hr008_renamed": {
+  "key": "7aaa0a351f52b6b6",
+  "mutation_score": 1.0,
+  "total": 9,
+  "killed": 9,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he008"
+ },
+ "hr009_renamed": {
+  "key": "2b2c50dde694bcf4",
+  "mutation_score": 1.0,
+  "total": 7,
+  "killed": 7,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he009"
+ },
+ "hr010_renamed": {
+  "key": "18d47f8607703245",
+  "mutation_score": 0.8824,
+  "total": 17,
+  "killed": 15,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   9,
+   13
+  ],
+  "derived_from": "he010"
+ },
+ "hr011_renamed": {
+  "key": "8545cbf456b097de",
+  "mutation_score": 1.0,
+  "total": 8,
+  "killed": 8,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he011"
+ },
+ "hr012_renamed": {
+  "key": "a108b943f41c3761",
+  "mutation_score": 1.0,
+  "total": 5,
+  "killed": 5,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he012"
+ },
+ "hr013_renamed": {
+  "key": "12e1e5645aa84a17",
+  "mutation_score": 1.0,
+  "total": 4,
+  "killed": 4,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he013"
+ },
+ "hr014_renamed": {
+  "key": "cdd98b77f4ea2c3a",
+  "mutation_score": 1.0,
+  "total": 5,
+  "killed": 5,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he014"
+ },
+ "hr015_renamed": {
+  "key": "691fa03bbaf3484b",
+  "mutation_score": 1.0,
+  "total": 4,
+  "killed": 4,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he015"
+ },
+ "hr016_renamed": {
+  "key": "67ff4966852cef69",
+  "mutation_score": 1.0,
+  "total": 1,
+  "killed": 1,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he016"
+ },
+ "hr017_renamed": {
+  "key": "26d51a0f2285597f",
+  "mutation_score": 1.0,
+  "total": 9,
+  "killed": 9,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he017"
+ },
+ "hr018_renamed": {
+  "key": "9f0f38a5de1b5527",
+  "mutation_score": 0.8333,
+  "total": 12,
+  "killed": 10,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 2,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   9,
+   10
+  ],
+  "derived_from": "he018"
+ },
+ "hr019_renamed": {
+  "key": "e0eeb2ae213e577a",
+  "mutation_score": 0.875,
+  "total": 24,
+  "killed": 21,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 3,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   19,
+   20,
+   22
+  ],
+  "derived_from": "he019"
+ },
+ "hr020_renamed": {
+  "key": "6819a8db10cf405c",
+  "mutation_score": 0.75,
+  "total": 16,
+  "killed": 12,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 2,
+   "reached_unmeasured": 2,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   1,
+   8,
+   11,
+   15
+  ],
+  "derived_from": "he020"
+ },
+ "hr021_renamed": {
+  "key": "4151c3bdbf1edc87",
+  "mutation_score": 1.0,
+  "total": 6,
+  "killed": 6,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he021"
+ },
+ "hr022_renamed": {
+  "key": "2ba34084e159d29c",
+  "mutation_score": 1.0,
+  "total": 1,
+  "killed": 1,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he022"
+ },
+ "hr023_renamed": {
+  "key": "e0aef9d409303113",
+  "mutation_score": 1.0,
+  "total": 1,
+  "killed": 1,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he023"
+ },
+ "hr024_renamed": {
+  "key": "14d9696779f2194c",
+  "mutation_score": 1.0,
+  "total": 5,
+  "killed": 5,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he024"
+ },
+ "hr025_renamed": {
+  "key": "02722aaa45261d09",
+  "mutation_score": 0.8696,
+  "total": 23,
+  "killed": 20,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 1,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 2,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   7,
+   18,
+   23
+  ],
+  "derived_from": "he025"
+ },
+ "hr026_renamed": {
+  "key": "5875bc1d585a19e1",
+  "mutation_score": 1.0,
+  "total": 5,
+  "killed": 5,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he026"
+ },
+ "hr027_renamed": {
+  "key": "b52a96a56d07c56a",
+  "mutation_score": 1.0,
+  "total": 1,
+  "killed": 1,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he027"
+ },
+ "hr028_renamed": {
+  "key": "5db00c2375290dd5",
+  "mutation_score": 1.0,
+  "total": 2,
+  "killed": 2,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he028"
+ },
+ "hr029_renamed": {
+  "key": "fade82201616e3d8",
+  "mutation_score": 1.0,
+  "total": 1,
+  "killed": 1,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he029"
+ },
+ "hr030_renamed": {
+  "key": "995cff0a4687a846",
+  "mutation_score": 1.0,
+  "total": 4,
+  "killed": 4,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he030"
+ },
+ "hr031_renamed": {
+  "key": "3545ac2b8ae09158",
+  "mutation_score": 0.8824,
+  "total": 17,
+  "killed": 15,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 2,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   3,
+   8
+  ],
+  "derived_from": "he031"
+ },
+ "hr032_renamed": {
+  "key": "0723994f674beea4",
+  "mutation_score": 0.7941,
+  "total": 34,
+  "killed": 27,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 1,
+   "infected_not_detected": 4,
+   "reached_unmeasured": 2,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   6,
+   12,
+   17,
+   19,
+   20,
+   21,
+   30
+  ],
+  "derived_from": "he032"
+ },
+ "hr034_renamed": {
+  "key": "e16103dc3295e6eb",
+  "mutation_score": 1.0,
+  "total": 1,
+  "killed": 1,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he034"
+ },
+ "hr035_renamed": {
+  "key": "d8bd0f88cf2e8e30",
+  "mutation_score": 0.7143,
+  "total": 7,
+  "killed": 5,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 2,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   4,
+   5
+  ],
+  "derived_from": "he035"
+ },
+ "hr036_renamed": {
+  "key": "ef7774420c82da83",
+  "mutation_score": 0.9524,
+  "total": 21,
+  "killed": 20,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   14
+  ],
+  "derived_from": "he036"
+ },
+ "hr037_renamed": {
+  "key": "1ab305cdfe70d8b8",
+  "mutation_score": 1.0,
+  "total": 15,
+  "killed": 15,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he037"
+ },
+ "hr038_renamed": {
+  "key": "8098588b7dd91fae",
+  "mutation_score": 0.85,
+  "total": 20,
+  "killed": 17,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 3,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   2,
+   10,
+   18
+  ],
+  "derived_from": "he038"
+ },
+ "hr039_renamed": {
+  "key": "00f7ab36690967e9",
+  "mutation_score": 0.8537,
+  "total": 41,
+  "killed": 35,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 5,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   10,
+   13,
+   23,
+   28,
+   34,
+   35
+  ],
+  "derived_from": "he039"
+ },
+ "hr040_renamed": {
+  "key": "89f03daa0a765d6c",
+  "mutation_score": 0.7692,
+  "total": 13,
+  "killed": 10,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 3,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   3,
+   5,
+   6
+  ],
+  "derived_from": "he040"
+ },
+ "hr041_renamed": {
+  "key": "1b5dee9947da2417",
+  "mutation_score": 1.0,
+  "total": 3,
+  "killed": 3,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he041"
+ },
+ "hr042_renamed": {
+  "key": "12e703cf091a05f0",
+  "mutation_score": 1.0,
+  "total": 3,
+  "killed": 3,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he042"
+ },
+ "hr043_renamed": {
+  "key": "852190b72f8f2df5",
+  "mutation_score": 0.9,
+  "total": 10,
+  "killed": 9,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   7
+  ],
+  "derived_from": "he043"
+ },
+ "hr044_renamed": {
+  "key": "72b872ebd3e43633",
+  "mutation_score": 1.0,
+  "total": 11,
+  "killed": 11,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he044"
+ },
+ "hr045_renamed": {
+  "key": "8d5fd0431f3f9efb",
+  "mutation_score": 1.0,
+  "total": 4,
+  "killed": 4,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he045"
+ },
+ "hr046_renamed": {
+  "key": "85463d99481fbe44",
+  "mutation_score": 0.8333,
+  "total": 30,
+  "killed": 25,
+  "diagnosis_counts": {
+   "not_reached": 1,
+   "reached_not_infected": 2,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   4,
+   6,
+   8,
+   13,
+   27
+  ],
+  "derived_from": "he046"
+ },
+ "hr047_renamed": {
+  "key": "23ab24cf2cb836d2",
+  "mutation_score": 1.0,
+  "total": 19,
+  "killed": 19,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he047"
+ },
+ "hr048_renamed": {
+  "key": "d9a0c0ef2a651e52",
+  "mutation_score": 1.0,
+  "total": 9,
+  "killed": 9,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he048"
+ },
+ "hr049_renamed": {
+  "key": "349f2f5a7ef331c5",
+  "mutation_score": 1.0,
+  "total": 7,
+  "killed": 7,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he049"
+ },
+ "hr050_renamed": {
+  "key": "d2e8ebfae0976ff8",
+  "mutation_score": 1.0,
+  "total": 20,
+  "killed": 20,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he050"
+ },
+ "hr051_renamed": {
+  "key": "dfce2b47df7024b9",
+  "mutation_score": 0.875,
+  "total": 8,
+  "killed": 7,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   8
+  ],
+  "derived_from": "he051"
+ },
+ "hr052_renamed": {
+  "key": "7968eaf2c54c8d10",
+  "mutation_score": 0.8571,
+  "total": 7,
+  "killed": 6,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   6
+  ],
+  "derived_from": "he052"
+ },
+ "hr053_renamed": {
+  "key": "57ca167438165a87",
+  "mutation_score": 1.0,
+  "total": 2,
+  "killed": 2,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he053"
+ },
+ "hr054_renamed": {
+  "key": "d3739b41e6405213",
+  "mutation_score": 1.0,
+  "total": 2,
+  "killed": 2,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he054"
+ },
+ "hr055_renamed": {
+  "key": "63b9bbb1e30508cb",
+  "mutation_score": 1.0,
+  "total": 16,
+  "killed": 16,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he055"
+ },
+ "hr056_renamed": {
+  "key": "b79828de414762d4",
+  "mutation_score": 0.95,
+  "total": 20,
+  "killed": 19,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   14
+  ],
+  "derived_from": "he056"
+ },
+ "hr057_renamed": {
+  "key": "37b6a0f65bdf6754",
+  "mutation_score": 1.0,
+  "total": 9,
+  "killed": 9,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he057"
+ },
+ "hr058_renamed": {
+  "key": "58248123ed81c8d3",
+  "mutation_score": 1.0,
+  "total": 5,
+  "killed": 5,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he058"
+ },
+ "hr059_renamed": {
+  "key": "a8a7361e907fbe37",
+  "mutation_score": 0.6207,
+  "total": 29,
+  "killed": 18,
+  "diagnosis_counts": {
+   "not_reached": 2,
+   "reached_not_infected": 0,
+   "infected_not_detected": 7,
+   "reached_unmeasured": 2,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   5,
+   7,
+   9,
+   12,
+   13,
+   16,
+   17,
+   18,
+   21,
+   22,
+   24
+  ],
+  "derived_from": "he059"
+ },
+ "hr060_renamed": {
+  "key": "7f3542e507f2b893",
+  "mutation_score": 1.0,
+  "total": 3,
+  "killed": 3,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he060"
+ },
+ "hr061_renamed": {
+  "key": "bf7f33f98a0c680f",
+  "mutation_score": 0.95,
+  "total": 20,
+  "killed": 19,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   14
+  ],
+  "derived_from": "he061"
+ },
+ "hr062_renamed": {
+  "key": "509a1ee8ac995fa7",
+  "mutation_score": 1.0,
+  "total": 3,
+  "killed": 3,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he062"
+ },
+ "hr063_renamed": {
+  "key": "c2de5cb89c2ed182",
+  "mutation_score": 1.0,
+  "total": 24,
+  "killed": 24,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he063"
+ },
+ "hr064_renamed": {
+  "key": "923e4db32f2a9976",
+  "mutation_score": 0.9,
+  "total": 20,
+  "killed": 18,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   1,
+   2
+  ],
+  "derived_from": "he064"
+ },
+ "hr065_renamed": {
+  "key": "64c54205868acd08",
+  "mutation_score": 1.0,
+  "total": 11,
+  "killed": 11,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he065"
+ },
+ "hr066_renamed": {
+  "key": "7b1a8366d8cf9118",
+  "mutation_score": 0.8571,
+  "total": 7,
+  "killed": 6,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   5
+  ],
+  "derived_from": "he066"
+ },
+ "hr067_renamed": {
+  "key": "d1d11a06c898ce0e",
+  "mutation_score": 1.0,
+  "total": 6,
+  "killed": 6,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he067"
+ },
+ "hr068_renamed": {
+  "key": "0de5e2a97ccd15cb",
+  "mutation_score": 0.9231,
+  "total": 13,
+  "killed": 12,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   9
+  ],
+  "derived_from": "he068"
+ },
+ "hr069_renamed": {
+  "key": "c675ec8b25ca8479",
+  "mutation_score": 0.9412,
+  "total": 17,
+  "killed": 16,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   17
+  ],
+  "derived_from": "he069"
+ },
+ "hr070_renamed": {
+  "key": "1027afc47760116f",
+  "mutation_score": 1.0,
+  "total": 10,
+  "killed": 10,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he070"
+ },
+ "hr071_renamed": {
+  "key": "1d2ab7091d51d430",
+  "mutation_score": 0.9355,
+  "total": 31,
+  "killed": 29,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 2,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   12,
+   14
+  ],
+  "derived_from": "he071"
+ },
+ "hr072_renamed": {
+  "key": "2e85e1917eeafc56",
+  "mutation_score": 0.875,
+  "total": 24,
+  "killed": 21,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 3,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   8,
+   21,
+   22
+  ],
+  "derived_from": "he072"
+ },
+ "hr073_renamed": {
+  "key": "bf9f2a15c6200db2",
+  "mutation_score": 1.0,
+  "total": 13,
+  "killed": 13,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he073"
+ },
+ "hr074_renamed": {
+  "key": "2811f2356b50f2ae",
+  "mutation_score": 1.0,
+  "total": 13,
+  "killed": 13,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he074"
+ },
+ "hr075_renamed": {
+  "key": "607477f9e14df040",
+  "mutation_score": 0.8077,
+  "total": 26,
+  "killed": 21,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 4,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   8,
+   10,
+   12,
+   14,
+   21
+  ],
+  "derived_from": "he075"
+ },
+ "hr076_renamed": {
+  "key": "d511d202c902b7e0",
+  "mutation_score": 1.0,
+  "total": 15,
+  "killed": 15,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he076"
+ },
+ "hr077_renamed": {
+  "key": "af79cc96fb253548",
+  "mutation_score": 1.0,
+  "total": 9,
+  "killed": 9,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he077"
+ },
+ "hr078_renamed": {
+  "key": "549d6a15f0245dae",
+  "mutation_score": 1.0,
+  "total": 15,
+  "killed": 15,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he078"
+ },
+ "hr079_renamed": {
+  "key": "e85a16bf0b773603",
+  "mutation_score": 1.0,
+  "total": 6,
+  "killed": 6,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he079"
+ },
+ "hr080_renamed": {
+  "key": "ebe9e889cd609f49",
+  "mutation_score": 0.96,
+  "total": 25,
+  "killed": 24,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   22
+  ],
+  "derived_from": "he080"
+ },
+ "hr081_renamed": {
+  "key": "d167d5fc892691b7",
+  "mutation_score": 0.8267,
+  "total": 75,
+  "killed": 62,
+  "diagnosis_counts": {
+   "not_reached": 6,
+   "reached_not_infected": 7,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   8,
+   10,
+   13,
+   18,
+   26,
+   32,
+   34,
+   37,
+   40,
+   42,
+   43,
+   48,
+   50
+  ],
+  "derived_from": "he081"
+ },
+ "hr082_renamed": {
+  "key": "a986a991cef71854",
+  "mutation_score": 1.0,
+  "total": 18,
+  "killed": 18,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he082"
+ },
+ "hr083_renamed": {
+  "key": "83758aa34fbcc876",
+  "mutation_score": 1.0,
+  "total": 12,
+  "killed": 12,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he083"
+ },
+ "hr084_renamed": {
+  "key": "e963fc9e881f2aa0",
+  "mutation_score": 1.0,
+  "total": 2,
+  "killed": 2,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he084"
+ },
+ "hr085_renamed": {
+  "key": "cb6914b9cc5a6232",
+  "mutation_score": 1.0,
+  "total": 7,
+  "killed": 7,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he085"
+ },
+ "hr086_renamed": {
+  "key": "abc4f634c7a42772",
+  "mutation_score": 1.0,
+  "total": 4,
+  "killed": 4,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he086"
+ },
+ "hr087_renamed": {
+  "key": "a7b6e1be76427d97",
+  "mutation_score": 1.0,
+  "total": 6,
+  "killed": 6,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he087"
+ },
+ "hr088_renamed": {
+  "key": "82f8983df6f10479",
+  "mutation_score": 0.9091,
+  "total": 11,
+  "killed": 10,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   7
+  ],
+  "derived_from": "he088"
+ },
+ "hr089_renamed": {
+  "key": "d0fcb49dbe8ac61d",
+  "mutation_score": 0.8667,
+  "total": 15,
+  "killed": 13,
+  "diagnosis_counts": {
+   "not_reached": 2,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   9,
+   10
+  ],
+  "derived_from": "he089"
+ },
+ "hr090_renamed": {
+  "key": "523ec3780ed96964",
+  "mutation_score": 1.0,
+  "total": 6,
+  "killed": 6,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he090"
+ },
+ "hr091_renamed": {
+  "key": "374f9c1a239ad423",
+  "mutation_score": 1.0,
+  "total": 7,
+  "killed": 7,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he091"
+ },
+ "hr092_renamed": {
+  "key": "3e760762fa31cb96",
+  "mutation_score": 1.0,
+  "total": 16,
+  "killed": 16,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he092"
+ },
+ "hr093_renamed": {
+  "key": "2184816cbcd0ff31",
+  "mutation_score": 1.0,
+  "total": 9,
+  "killed": 9,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he093"
+ },
+ "hr094_renamed": {
+  "key": "72166b9d82abd35a",
+  "mutation_score": 0.8333,
+  "total": 30,
+  "killed": 25,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 4,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   7,
+   22,
+   23,
+   25,
+   29
+  ],
+  "derived_from": "he094"
+ },
+ "hr095_renamed": {
+  "key": "017afcc8cace5edf",
+  "mutation_score": 0.8974,
+  "total": 39,
+  "killed": 35,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 3,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   6,
+   20,
+   32,
+   38
+  ],
+  "derived_from": "he095"
+ },
+ "hr096_renamed": {
+  "key": "620b81865feeec38",
+  "mutation_score": 1.0,
+  "total": 14,
+  "killed": 14,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he096"
+ },
+ "hr097_renamed": {
+  "key": "6455c4137f4d14c7",
+  "mutation_score": 1.0,
+  "total": 6,
+  "killed": 6,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he097"
+ },
+ "hr098_renamed": {
+  "key": "e5b2ddf1153712d8",
+  "mutation_score": 1.0,
+  "total": 10,
+  "killed": 10,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he098"
+ },
+ "hr099_renamed": {
+  "key": "badc62b107fcd032",
+  "mutation_score": 0.5312,
+  "total": 32,
+  "killed": 17,
+  "diagnosis_counts": {
+   "not_reached": 5,
+   "reached_not_infected": 3,
+   "infected_not_detected": 3,
+   "reached_unmeasured": 4,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   10,
+   12,
+   14,
+   18,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   32
+  ],
+  "derived_from": "he099"
+ },
+ "hr100_renamed": {
+  "key": "3426dab441e2d0b0",
+  "mutation_score": 1.0,
+  "total": 4,
+  "killed": 4,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he100"
+ },
+ "hr101_renamed": {
+  "key": "d490d72149013159",
+  "mutation_score": 0.8333,
+  "total": 12,
+  "killed": 10,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 2,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   8,
+   12
+  ],
+  "derived_from": "he101"
+ },
+ "hr102_renamed": {
+  "key": "51247650da3b72aa",
+  "mutation_score": 1.0,
+  "total": 20,
+  "killed": 20,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he102"
+ },
+ "hr103_renamed": {
+  "key": "93bda3c37f8739ff",
+  "mutation_score": 1.0,
+  "total": 17,
+  "killed": 17,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he103"
+ },
+ "hr104_renamed": {
+  "key": "6aeeff394cd3fc05",
+  "mutation_score": 1.0,
+  "total": 8,
+  "killed": 8,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he104"
+ },
+ "hr105_renamed": {
+  "key": "82835c89217893ea",
+  "mutation_score": 0.8333,
+  "total": 24,
+  "killed": 20,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 4,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   10,
+   11,
+   19,
+   20
+  ],
+  "derived_from": "he105"
+ },
+ "hr106_renamed": {
+  "key": "d951c68d3f7c53e1",
+  "mutation_score": 0.9643,
+  "total": 28,
+  "killed": 27,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   23
+  ],
+  "derived_from": "he106"
+ },
+ "hr107_renamed": {
+  "key": "8226335e7781023e",
+  "mutation_score": 1.0,
+  "total": 30,
+  "killed": 30,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he107"
+ },
+ "hr108_renamed": {
+  "key": "bc57bc83998cd82d",
+  "mutation_score": 0.8182,
+  "total": 22,
+  "killed": 18,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 4,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   7,
+   8,
+   11,
+   12
+  ],
+  "derived_from": "he108"
+ },
+ "hr109_renamed": {
+  "key": "11b72f4824cf17b4",
+  "mutation_score": 0.9444,
+  "total": 18,
+  "killed": 17,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   3
+  ],
+  "derived_from": "he109"
+ },
+ "hr110_renamed": {
+  "key": "deda35bd983794f1",
+  "mutation_score": 1.0,
+  "total": 27,
+  "killed": 27,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he110"
+ },
+ "hr111_renamed": {
+  "key": "104d3f8af947ee1c",
+  "mutation_score": 0.9,
+  "total": 20,
+  "killed": 18,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   8,
+   15
+  ],
+  "derived_from": "he111"
+ },
+ "hr112_renamed": {
+  "key": "cdc53d04f20f09fc",
+  "mutation_score": 1.0,
+  "total": 7,
+  "killed": 7,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he112"
+ },
+ "hr113_renamed": {
+  "key": "8c2e44349b5ea501",
+  "mutation_score": 1.0,
+  "total": 21,
+  "killed": 21,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he113"
+ },
+ "hr114_renamed": {
+  "key": "0ffbd9ef761203ab",
+  "mutation_score": 0.9091,
+  "total": 22,
+  "killed": 20,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 2,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   16,
+   20
+  ],
+  "derived_from": "he114"
+ },
+ "hr115_renamed": {
+  "key": "0f16b95c36844490",
+  "mutation_score": 1.0,
+  "total": 2,
+  "killed": 2,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he115"
+ },
+ "hr116_renamed": {
+  "key": "72525aa5c907cd4e",
+  "mutation_score": 0.6667,
+  "total": 3,
+  "killed": 2,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 1
+  },
+  "survivor_ids": [
+   3
+  ],
+  "derived_from": "he116"
+ },
+ "hr117_renamed": {
+  "key": "20fe1c96884d038d",
+  "mutation_score": 1.0,
+  "total": 17,
+  "killed": 17,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he117"
+ },
+ "hr118_renamed": {
+  "key": "7c731913629c4f82",
+  "mutation_score": 0.8529,
+  "total": 34,
+  "killed": 29,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 5,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "derived_from": "he118"
+ },
+ "hr119_renamed": {
+  "key": "e92a5dac6bec8f96",
+  "mutation_score": 0.9706,
+  "total": 34,
+  "killed": 33,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   19
+  ],
+  "derived_from": "he119"
+ },
+ "hr120_renamed": {
+  "key": "961e3e33a256f899",
+  "mutation_score": 1.0,
+  "total": 8,
+  "killed": 8,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he120"
+ },
+ "hr121_renamed": {
+  "key": "a6c3b9c51a1c9365",
+  "mutation_score": 1.0,
+  "total": 10,
+  "killed": 10,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he121"
+ },
+ "hr122_renamed": {
+  "key": "65a081c588c04e33",
+  "mutation_score": 1.0,
+  "total": 4,
+  "killed": 4,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he122"
+ },
+ "hr123_renamed": {
+  "key": "384bf20738f90765",
+  "mutation_score": 1.0,
+  "total": 31,
+  "killed": 31,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he123"
+ },
+ "hr124_renamed": {
+  "key": "04ddb9159269e771",
+  "mutation_score": 0.5152,
+  "total": 66,
+  "killed": 34,
+  "diagnosis_counts": {
+   "not_reached": 5,
+   "reached_not_infected": 9,
+   "infected_not_detected": 17,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   2,
+   12,
+   16,
+   17,
+   22,
+   26,
+   30,
+   33,
+   34,
+   36,
+   39,
+   40,
+   43,
+   45,
+   47,
+   48,
+   49,
+   50,
+   51,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   64,
+   65,
+   66
+  ],
+  "derived_from": "he124"
+ },
+ "hr125_renamed": {
+  "key": "299a9d9988c65ddf",
+  "mutation_score": 1.0,
+  "total": 14,
+  "killed": 14,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he125"
+ },
+ "hr126_renamed": {
+  "key": "bbc5f9995dce2796",
+  "mutation_score": 0.9524,
+  "total": 21,
+  "killed": 20,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   20
+  ],
+  "derived_from": "he126"
+ },
+ "hr127_renamed": {
+  "key": "378f25cfb21d0649",
+  "mutation_score": 0.5897,
+  "total": 39,
+  "killed": 23,
+  "diagnosis_counts": {
+   "not_reached": 9,
+   "reached_not_infected": 1,
+   "infected_not_detected": 6,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   7,
+   8,
+   14,
+   15,
+   17,
+   18,
+   19,
+   25,
+   27,
+   28,
+   29,
+   34,
+   36,
+   37,
+   38,
+   39
+  ],
+  "derived_from": "he127"
+ },
+ "hr128_renamed": {
+  "key": "5756b623af29f310",
+  "mutation_score": 0.8462,
+  "total": 13,
+  "killed": 11,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 2,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   11,
+   13
+  ],
+  "derived_from": "he128"
+ },
+ "hr129_renamed": {
+  "key": "8b527b7984707b4b",
+  "mutation_score": 0.913,
+  "total": 46,
+  "killed": 42,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 3,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   2,
+   5,
+   7,
+   8
+  ],
+  "derived_from": "he129"
+ },
+ "hr130_renamed": {
+  "key": "20e5f25fe7c51c03",
+  "mutation_score": 1.0,
+  "total": 33,
+  "killed": 33,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he130"
+ },
+ "hr131_renamed": {
+  "key": "8ed2b569d48f28dc",
+  "mutation_score": 0.9048,
+  "total": 21,
+  "killed": 19,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   13,
+   20
+  ],
+  "derived_from": "he131"
+ },
+ "hr132_renamed": {
+  "key": "f7a371aa9bac722e",
+  "mutation_score": 0.9655,
+  "total": 29,
+  "killed": 28,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 1,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   26
+  ],
+  "derived_from": "he132"
+ },
+ "hr133_renamed": {
+  "key": "d941687971242896",
+  "mutation_score": 1.0,
+  "total": 7,
+  "killed": 7,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he133"
+ },
+ "hr134_renamed": {
+  "key": "251e605ba059b823",
+  "mutation_score": 0.875,
+  "total": 16,
+  "killed": 14,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 2,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   12,
+   16
+  ],
+  "derived_from": "he134"
+ },
+ "hr135_renamed": {
+  "key": "e664b3a97744fcbc",
+  "mutation_score": 0.8889,
+  "total": 18,
+  "killed": 16,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 1,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   6,
+   13
+  ],
+  "derived_from": "he135"
+ },
+ "hr136_renamed": {
+  "key": "781194dc6324b505",
+  "mutation_score": 1.0,
+  "total": 9,
+  "killed": 9,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he136"
+ },
+ "hr137_renamed": {
+  "key": "a123f5482dd2e83c",
+  "mutation_score": 0.8571,
+  "total": 14,
+  "killed": 12,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 2,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   9,
+   14
+  ],
+  "derived_from": "he137"
+ },
+ "hr138_renamed": {
+  "key": "7d08eb21fbb68453",
+  "mutation_score": 1.0,
+  "total": 9,
+  "killed": 9,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he138"
+ },
+ "hr139_renamed": {
+  "key": "67bd42148ae6a21b",
+  "mutation_score": 0.9167,
+  "total": 12,
+  "killed": 11,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   10
+  ],
+  "derived_from": "he139"
+ },
+ "hr140_renamed": {
+  "key": "90394d8e6fdcb75f",
+  "mutation_score": 0.8889,
+  "total": 63,
+  "killed": 56,
+  "diagnosis_counts": {
+   "not_reached": 3,
+   "reached_not_infected": 2,
+   "infected_not_detected": 2,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   14,
+   16,
+   17,
+   28,
+   29,
+   47,
+   56
+  ],
+  "derived_from": "he140"
+ },
+ "hr141_renamed": {
+  "key": "d609e217ccd5432a",
+  "mutation_score": 1.0,
+  "total": 36,
+  "killed": 36,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he141"
+ },
+ "hr142_renamed": {
+  "key": "36199fa917de882a",
+  "mutation_score": 0.9583,
+  "total": 24,
+  "killed": 23,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   19
+  ],
+  "derived_from": "he142"
+ },
+ "hr143_renamed": {
+  "key": "9dc78d3ff02e379f",
+  "mutation_score": 0.875,
+  "total": 24,
+  "killed": 21,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 2,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   13,
+   22,
+   24
+  ],
+  "derived_from": "he143"
+ },
+ "hr144_renamed": {
+  "key": "bf2f8fd3aeb4e1c0",
+  "mutation_score": 1.0,
+  "total": 16,
+  "killed": 16,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he144"
+ },
+ "hr145_renamed": {
+  "key": "183998b80663de3e",
+  "mutation_score": 0.8421,
+  "total": 19,
+  "killed": 16,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 3,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   8,
+   11,
+   12
+  ],
+  "derived_from": "he145"
+ },
+ "hr146_renamed": {
+  "key": "fe860d0d74b4de12",
+  "mutation_score": 0.9167,
+  "total": 24,
+  "killed": 22,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 2,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   5,
+   10
+  ],
+  "derived_from": "he146"
+ },
+ "hr147_renamed": {
+  "key": "5edaed148d3c6158",
+  "mutation_score": 0.8696,
+  "total": 23,
+  "killed": 20,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 3,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   4,
+   6,
+   17
+  ],
+  "derived_from": "he147"
+ },
+ "hr148_renamed": {
+  "key": "e5405a297ac918fd",
+  "mutation_score": 0.9615,
+  "total": 26,
+  "killed": 25,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 1,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   8
+  ],
+  "derived_from": "he148"
+ },
+ "hr149_renamed": {
+  "key": "ded5a47ca65b7890",
+  "mutation_score": 1.0,
+  "total": 9,
+  "killed": 9,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he149"
+ },
+ "hr150_renamed": {
+  "key": "1d9bd582e9a347be",
+  "mutation_score": 0.9091,
+  "total": 11,
+  "killed": 10,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   7
+  ],
+  "derived_from": "he150"
+ },
+ "hr151_renamed": {
+  "key": "237b788355343666",
+  "mutation_score": 0.9231,
+  "total": 13,
+  "killed": 12,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 1,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   5
+  ],
+  "derived_from": "he151"
+ },
+ "hr152_renamed": {
+  "key": "68b13f28dd603906",
+  "mutation_score": 1.0,
+  "total": 2,
+  "killed": 2,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he152"
+ },
+ "hr153_renamed": {
+  "key": "c0857f6db680c651",
+  "mutation_score": 0.9545,
+  "total": 22,
+  "killed": 21,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   18
+  ],
+  "derived_from": "he153"
+ },
+ "hr154_renamed": {
+  "key": "91913febe7089119",
+  "mutation_score": 0.75,
+  "total": 16,
+  "killed": 12,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 2,
+   "reached_unmeasured": 2,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   8,
+   9,
+   13,
+   16
+  ],
+  "derived_from": "he154"
+ },
+ "hr155_renamed": {
+  "key": "eed69f3f27d2fda6",
+  "mutation_score": 1.0,
+  "total": 16,
+  "killed": 16,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he155"
+ },
+ "hr156_renamed": {
+  "key": "531800e641f62ef5",
+  "mutation_score": 1.0,
+  "total": 46,
+  "killed": 46,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he156"
+ },
+ "hr157_renamed": {
+  "key": "bce9070fd2aa4a70",
+  "mutation_score": 0.7647,
+  "total": 17,
+  "killed": 13,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 4,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   8,
+   9,
+   14,
+   15
+  ],
+  "derived_from": "he157"
+ },
+ "hr158_renamed": {
+  "key": "0230edb5667885ac",
+  "mutation_score": 1.0,
+  "total": 3,
+  "killed": 3,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he158"
+ },
+ "hr159_renamed": {
+  "key": "180bb21e887e9371",
+  "mutation_score": 0.8889,
+  "total": 9,
+  "killed": 8,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   2
+  ],
+  "derived_from": "he159"
+ },
+ "hr160_renamed": {
+  "key": "aeb7dddc29bf5cf3",
+  "mutation_score": 1.0,
+  "total": 7,
+  "killed": 7,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he160"
+ },
+ "hr161_renamed": {
+  "key": "1125548c89bda4a8",
+  "mutation_score": 0.9565,
+  "total": 23,
+  "killed": 22,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   21
+  ],
+  "derived_from": "he161"
+ },
+ "hr162_renamed": {
+  "key": "6b67df748584b579",
+  "mutation_score": 1.0,
+  "total": 2,
+  "killed": 2,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 0,
+   "reached_unmeasured": 0,
+   "unknown": 0
+  },
+  "survivor_ids": [],
+  "derived_from": "he162"
+ },
+ "hr163_renamed": {
+  "key": "45b770cc756e09db",
+  "mutation_score": 0.8182,
+  "total": 11,
+  "killed": 9,
+  "diagnosis_counts": {
+   "not_reached": 0,
+   "reached_not_infected": 0,
+   "infected_not_detected": 1,
+   "reached_unmeasured": 1,
+   "unknown": 0
+  },
+  "survivor_ids": [
+   5,
+   10
+  ],
+  "derived_from": "he163"
+ }
+}

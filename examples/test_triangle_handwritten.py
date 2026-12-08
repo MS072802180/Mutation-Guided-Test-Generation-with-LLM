@@ -1,8 +1,4 @@
-"""A deliberately weak hand-written suite, used by `--selftest`.
-
-It reaches most of the code but skips boundary inputs, so you will see
-surviving mutants in several diagnosis categories without calling any LLM.
-"""
+"""A deliberately weak hand-written suite for triangle, used by --selftest."""
 from triangle import classify_triangle
 
 

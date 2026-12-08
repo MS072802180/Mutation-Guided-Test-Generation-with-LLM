@@ -1,19 +1,4 @@
-"""
-Statistics for paired comparisons, standard library only (no scipy needed).
-
-  wilcoxon(x, y)        Wilcoxon signed-rank test, two-sided. Matches
-                        scipy.stats.wilcoxon defaults: zeros dropped ("wilcox"),
-                        same exact/approximate switching rule as scipy
-                        (exact for small samples, otherwise the normal
-                        approximation with tie correction).
-  rank_biserial(x, y)   matched-pairs rank-biserial correlation (effect size, -1..1)
-  a12(x, y)             Vargha-Delaney A12: P(X > Y) + 0.5 P(X = Y)
-  bootstrap_ci(d)       percentile bootstrap CI of the mean
-  holm(pvalues)         Holm-Bonferroni adjusted p-values
-
-Unit of analysis: one value per target program (repeats averaged first), so
-repeated runs of the same program are not counted as independent samples.
-"""
+"""Statistics for paired comparisons (standard library only)."""
 from __future__ import annotations
 
 import math

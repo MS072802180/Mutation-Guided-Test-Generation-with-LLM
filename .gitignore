@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+results/*
+!results/.gitkeep
+tests_generated/*
+!tests_generated/.gitkeep

@@ -1,22 +1,4 @@
-"""
-Runs a pytest suite against every mutant of a target module and diagnoses
-why each surviving mutant survived.
-
-Survivor diagnosis follows the reach / infect / propagate split named in the
-survey's Gap 2:
-
-    not_reached              no test executes the mutated location
-    reached_not_infected     executed, but no test input makes the original and
-                             mutated expression evaluate differently
-                             (missing boundary input, or an equivalent mutant)
-    infected_not_detected    some test produced a different intermediate value,
-                             but no assertion caught it (the fault did not
-                             propagate to a checked output, or the oracle is weak)
-    reached_unmeasured       executed; infection cannot be measured safely for
-                             this operator (statement deletion, or an expression
-                             containing a call)
-    unknown                  instrumentation failed or timed out
-"""
+"""Runs a test suite against every mutant and diagnoses why survivors survived."""
 from __future__ import annotations
 
 import json

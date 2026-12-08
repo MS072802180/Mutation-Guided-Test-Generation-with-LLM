@@ -1,14 +1,4 @@
-"""
-Where results are stored.
-
-By default everything goes inside the project (results/, tests_generated/).
-Set MG_DATA_DIR in .env to keep ALL experiment data in a separate folder, e.g.
-
-    MG_DATA_DIR=C:\\mg_data
-
-Then replacing, re-extracting or re-cloning the project folder can never delete
-your results, generated tests or the cached LLM replies (which make re-runs free).
-"""
+"""Where results are stored (set MG_DATA_DIR in .env to use a separate folder)."""
 from __future__ import annotations
 
 import os

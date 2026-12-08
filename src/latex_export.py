@@ -1,23 +1,4 @@
-"""
-Export a finished run into the LaTeX paper (paper/results/<name>/).
-
-    python make_figures.py results\\<run_id> --export main
-
-writes
-    paper/results/main/figures/*.pdf   vector figures (fonts embedded)
-    paper/results/main/macros.tex      every key number as a LaTeX command
-    paper/results/main/figures.tex     figure environments with \\label{fig:main-...}
-    paper/results/main/tables.tex      table environments with \\label{tab:main-...}
-    paper/results/main/*.tex           the raw tabulars (used by tables.tex)
-    paper/results/main/LABELS.txt      list of labels and macros to cite
-
-In main.tex:
-    \\input{results/main/macros}        (in the preamble or before first use)
-    \\input{results/main/figures}       (where the figures should go)
-    \\input{results/main/tables}
-and cite them with Fig.~\\ref{fig:main-score-iter}, Table~\\ref{tab:main-stats},
-or numbers such as \\MainCompOneAllDiff. Re-running the export updates everything.
-"""
+"""Exports a finished run as LaTeX figures, tables and number macros."""
 from __future__ import annotations
 
 import re

@@ -1,24 +1,4 @@
-"""
-Validate the automatic survivor diagnosis against your own manual labels.
-
-Step 1: export a sample of surviving mutants to label
-    python validate_diagnosis.py export                 latest run, 60 mutants
-    python validate_diagnosis.py export --run 20261112_101500 --n 80
-
-    -> results/<run_id>/validation_sheet.csv  (open it in Excel)
-       results/<run_id>/validation_instructions.txt
-
-Step 2: for each row, run   python validate_diagnosis.py show <row>   to see the
-mutated line in context and the tests, then fill in the `your_label` column for each row (and `equivalent` if you can
-tell). Save as CSV (keep the file name).
-
-Step 3: score the agreement
-    python validate_diagnosis.py score                  latest run
-
-    -> results/<run_id>/validation_results.txt: accuracy, Cohen's kappa, confusion
-       matrix, per-category precision/recall, and the share of equivalent mutants
-       among survivors (with a 95% Wilson interval).
-"""
+"""Validate the automatic survivor diagnosis against manual labels."""
 from __future__ import annotations
 
 import argparse
@@ -292,7 +272,13 @@ def score(run_dir: Path) -> None:
 
 
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog="steps:\n"
+               "  1. python validate_diagnosis.py export --run <run_id>   writes validation_sheet.csv\n"
+               "  2. fill the your_label and equivalent columns in a spreadsheet\n"
+               "  3. python validate_diagnosis.py score --run <run_id>    agreement and Cohen's kappa\n"
+               "  python validate_diagnosis.py show <row>                  details of one row")
     p.add_argument("action", choices=["export", "score", "show"])
     p.add_argument("row", nargs="?", type=int, help="row number (for show)")
     p.add_argument("--run", help="run id in results/ (default: latest)")

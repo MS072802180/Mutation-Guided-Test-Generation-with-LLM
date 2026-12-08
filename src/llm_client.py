@@ -1,15 +1,4 @@
-"""
-LLM client using only the Python standard library (urllib), so no SDK has to
-be installed. Supports three providers, chosen with LLM_PROVIDER in .env:
-
-  gemini  - Google Gemini API (free key: https://aistudio.google.com/apikey)
-  ollama  - local models via Ollama (https://ollama.com/download), no key, no cost
-  openai  - any OpenAI-compatible endpoint (OpenAI, Groq, OpenRouter, LM Studio...)
-
-Every call records token usage and latency (survey Gap 4: cost reporting).
-Replies are cached on disk by prompt hash, so re-running an experiment does
-not spend quota again (delete results/.llm_cache to force fresh calls).
-"""
+"""LLM client for Gemini, Ollama and OpenAI-compatible APIs (standard library only)."""
 from __future__ import annotations
 
 from src.paths import CACHE_DIR

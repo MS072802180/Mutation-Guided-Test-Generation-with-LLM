@@ -1,13 +1,4 @@
-"""
-Rebuild figures, tables and statistics for a finished run (no LLM calls), and
-optionally export them into the LaTeX paper.
-
-  python make_figures.py                                   latest run
-  python make_figures.py results\\20261111_234144           a specific run
-  python make_figures.py results\\20261111_234144 --export main
-        also writes paper/results/main/ (figures, tables, number macros);
-        see paper/results/main/LABELS.txt for what to cite
-"""
+"""Rebuild figures, tables and statistics for a finished run (no LLM calls)."""
 import argparse
 import sys
 from pathlib import Path

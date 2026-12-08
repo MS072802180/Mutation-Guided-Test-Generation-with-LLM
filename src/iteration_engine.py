@@ -1,13 +1,4 @@
-"""
-Core loop: generate -> validate on original -> mutate -> diagnose survivors
--> re-prompt -> repeat.
-
-mode="mutation"  survivor-guided prompting (survey Category B)
-mode="coverage"  coverage-guided prompting (uncovered lines / branch outcomes)
-mode="blind"     same loop and budget without mutant info (ablation control)
-Iteration 0 is the same vanilla prompt in both modes, so it doubles as the
-vanilla-prompting baseline.
-"""
+"""The feedback loop: generate, validate, mutate, diagnose, re-prompt."""
 from __future__ import annotations
 
 import json

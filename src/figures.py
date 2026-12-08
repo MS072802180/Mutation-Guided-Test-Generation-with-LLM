@@ -1,24 +1,4 @@
-"""
-Figures and tables for the report, built from a finished run folder.
-
-results/<run_id>/figures/  (each as vector .pdf for LaTeX and .png for Word/slides)
-  fig1_score_by_iteration     mean mutation score per iteration with 95% CI band (RQ3)
-  fig2_score_distribution     per-target final scores: vanilla, blind, mutation, human tests
-  fig3_paired_scatter         every target: blind / coverage (x) vs. mutation feedback (y)
-  fig4_survivor_diagnosis     why mutants survived: reach / infect / detect (Gap 2)
-  fig5_operator_kill_rate     kill rate per mutation operator, start vs. final (RQ4)
-  fig6_cost_vs_score          mean cumulative tokens vs. mean score (Gap 4)
-  fig7_custom_targets         per-target curves for the hand-written targets
-  fig8_coverage_vs_mutation   line coverage vs. mutation score of every final suite
-  fig9_contamination          original vs. renamed HumanEval problems
-results/<run_id>/
-  stats_summary.txt, stats_comparisons.csv, stats_table.tex     (see analysis.py)
-  per_target_means.csv, diagnosis_table.tex, operator_table.tex, operator_kill_rate.csv
-  report.pdf                  everything above in one PDF
-
-Fonts are embedded (IEEE PDF eXpress); widths match IEEE columns
-(single 3.5 in, double 7.16 in). Requires matplotlib.
-"""
+"""Figures and tables for the report, built from a finished run folder."""
 from __future__ import annotations
 
 import csv

@@ -1,20 +1,4 @@
-"""
-Compare runs made with different models (model as a factor).
-
-    python compare_runs.py 20261112_101500 20261114_093000
-
-Each run must use the same targets and modes (run the same command with
---provider/--model changed). Output in results/compare_<timestamp>/:
-  models_summary.txt / .csv   per model: mean scores per mode, key comparisons
-  models_table.tex            LaTeX table
-  fig_models.pdf/.png         mean final score per mode and model, 95% CI
-  fig_advantage.pdf/.png      per-target advantage of mutation feedback, per model
-
-Question answered: is the advantage of mutation feedback consistent across
-models? For each pair of models, the per-target advantage (mutation minus
-blind, and mutation minus coverage) is compared with a paired Wilcoxon test
-over the targets both runs share (Holm-corrected).
-"""
+"""Compare runs made with different models on the same targets and modes."""
 from __future__ import annotations
 
 import csv
@@ -35,7 +19,8 @@ from src.stats import bootstrap_ci, compare, holm  # noqa: E402
 def main():
     ids = sys.argv[1:]
     if len(ids) < 2:
-        sys.exit(__doc__)
+        sys.exit("Usage: python compare_runs.py <run_A> <run_B> [<run_C> ...]\n"
+                 "Runs must use the same targets and modes (same command, different --provider/--model).")
     runs = []
     for rid in ids:
         d = RESULTS_DIR / rid

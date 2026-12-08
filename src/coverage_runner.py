@@ -1,16 +1,4 @@
-"""
-Line and branch coverage of a test suite (standard library only).
-
-The target is instrumented with the ast module:
-  * every statement inside a function body records its line when it runs;
-  * every `if` / `while` / conditional-expression test records whether it
-    evaluated True and/or False (branch coverage = outcomes seen / 2 x tests).
-The instrumented copy is run with pytest in a temporary folder, exactly like a
-mutant, so the original file is never touched.
-
-Coverage is recorded for every mode at every iteration, and is the feedback
-signal of the coverage-guided mode (the coverage-vs-mutation comparison).
-"""
+"""Line and branch coverage of a test suite (standard library only)."""
 from __future__ import annotations
 
 import ast

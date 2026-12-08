@@ -1,15 +1,4 @@
-"""
-Turns raw LLM output into a clean, passing pytest suite.
-
-Problems in an earlier version of this code that this module fixes:
-  * Tests that FAIL on the original code were kept. A failing test "kills"
-    every mutant, so the mutation score was meaningless. Such tests are now
-    removed (and counted: they are wrong oracles, see the survey's Gap 5).
-  * New tests were appended as raw text, so a re-used name like `test_valid`
-    silently replaced the earlier test. Names are now made unique.
-  * Syntax errors or bad imports in one iteration broke the whole suite.
-    A broken chunk is now rejected and the previous suite is kept.
-"""
+"""Turns raw LLM output into a clean, passing pytest suite."""
 from __future__ import annotations
 
 import ast

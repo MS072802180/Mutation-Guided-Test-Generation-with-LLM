@@ -1,19 +1,4 @@
-"""
-Additional visuals for the paper and the presentation.
-
-Result figures (need a finished run)
-  fig10_forest            every paired comparison: mean difference with 95% CI, by target set
-  fig11_wrong_oracles     generated tests that failed on the original code, by mode (Gap 5)
-Method figures (explain the approach; drawn from the code's real settings)
-  method_pipeline         generate -> validate -> mutate -> diagnose -> feed back
-  method_diagnosis        reach / infect / detect decision for a surviving mutant
-  method_design           experimental design: targets x repeats x modes, shared iteration 0
-Tables (LaTeX tabulars)
-  benchmark_table.tex     the target programs: size, mutants
-  operators_def_table.tex mutation operators with an example of each
-  design_table.tex        experimental settings of the run
-  example_feedback.tex    a real mutation-feedback excerpt from the run (verbatim)
-"""
+"""Additional figures: forest plot, wrong oracles, and method diagrams."""
 from __future__ import annotations
 
 import ast
