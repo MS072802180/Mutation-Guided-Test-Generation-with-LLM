@@ -1,0 +1,4 @@
+# pytest runs the tests; matplotlib draws the figures (PDF/PNG).
+# Everything else uses the Python standard library.
+pytest>=8.0
+matplotlib>=3.8
